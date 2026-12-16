@@ -1,0 +1,7 @@
+fastapi==0.168.1
+pydantic==2.14.4
+cryptography==51.0.1
+uvicorn==0.57.0
+httpx==0.29.0
+jsonschema[format-nongpl]==4.26.0
+regex==2026.12.10

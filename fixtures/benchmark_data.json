@@ -1,0 +1,3873 @@
+{
+  "cases": [
+    {
+      "id": "clean",
+      "description": "All changes have independent approval and matching digests.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "d9b0acfc3da0ab26c085cc1e88176926af8f6a7c9265890976484d0758d5f573",
+      "label": "clear"
+    },
+    {
+      "id": "single",
+      "description": "One routine deployment in the audit window.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "10105ee403561f28b623f44675e39c3e1aa0c31c1140927f460fea7c6ddce3f8",
+        "expected": 1,
+        "sample_floor": 1
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "0fff5f85e4fa1de522cb860c8f414693642420ddf27f55e3f9975a17728b7469",
+      "label": "clear"
+    },
+    {
+      "id": "early",
+      "description": "Authorization issued one second before deployment.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767229199,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "738123cec32530fb4e99dcaf1a27adfaaddedca59c05832e1a4abd38581cee9d",
+      "label": "clear"
+    },
+    {
+      "id": "expiry",
+      "description": "Deployment precedes expiry by one second.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767229201,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "d8db2addce7c2f2d2ab4db6e670f7fb320d9880be7f6375f74f31dd69d72cfb5",
+      "label": "clear"
+    },
+    {
+      "id": "edge",
+      "description": "Final second of the reporting period.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "773ca76cef5672de93783974f0635eedbbf6cebeb577fc21a01d29163cb07447",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767311699,
+            "expires_at": 1767312198,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767311999,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "c4a335446487eb2e5a6ab2023a178426caba7edb10fb7b3af644787a38668b31",
+      "label": "clear"
+    },
+    {
+      "id": "start",
+      "description": "First second of the reporting period.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "558d7bcc8bbd5e39bbd14aec07d1c470cf1fd76c2a37bc3dc4a56e3e24f54373",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767225300,
+            "expires_at": 1767225799,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767225600,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "a92ae9615600f7f0bcb0edf9703b379c163bef33ed749ae40c48a0830d4ab6ae",
+      "label": "clear"
+    },
+    {
+      "id": "surplus",
+      "description": "Unused approved ticket does not represent a deployment.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          },
+          {
+            "id": "CHG-extra",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "f008cb871d280690e073fcff45fe4b8194d5e4bfb3393c43ce6d40c2cd80fd88",
+      "label": "clear"
+    },
+    {
+      "id": "shared",
+      "description": "An approved release is deployed twice within its window.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "963ca34d725e8f0c54f28afc83887b5d54beacd111cc2f19f27123233fa968f5",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "cb73c0b07e8ce2644fe897b10b11b088c87bf9650ea6ad800c2f9975032a2ecf",
+      "label": "clear"
+    },
+    {
+      "id": "coverage",
+      "description": "One of the committed deployment statements is missing.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "a9abdf9d65aca89473fb6fdca2f409294aa91ffc15d09af512de64d0f884ab9e",
+      "label": "exceptions"
+    },
+    {
+      "id": "population",
+      "description": "The observed count matches but a committed subject changed.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "ledger",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "38565c9e35e7cb6cb6dd8dd5ebade289dd4773ae71a14f097edac7255d2c0f9b",
+      "label": "exceptions"
+    },
+    {
+      "id": "metadata",
+      "description": "A deployment reporter did not attest to completeness.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "ee78c0501869914feea918485a134f06d5362b7567b2c5f62e6b6a61b9f698c4",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": null
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "cad5d1ef0023953da8d63bd2a4d67fcc925fca4c658f0011df19326428162e95",
+      "label": "exceptions"
+    },
+    {
+      "id": "outside",
+      "description": "Deployment is at the exclusive period end.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "68ca0de5530b2493138bdd12a02e602e2eb137711e9976a54006e6c2da5f5cea",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767311700,
+            "expires_at": 1767312199,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767312000,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "f78ea72183ac831b77bd48e66b59517b43d08be38dec80a5b7cffa7d58d018bd",
+      "label": "exceptions"
+    },
+    {
+      "id": "unlinked",
+      "description": "Deployment carries no ticket ID.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "bd5795d9bb6eda66bf663ac751b60a6cd28fc1e0e0ae802055009af343b46caf",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": null,
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "a46e5c8510ee4d5a5b6ad01d2a138a2c009bc93e30d69fc2982c8ea3f5428f34",
+      "label": "exceptions"
+    },
+    {
+      "id": "missing",
+      "description": "Ticket ID points to a missing export row.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "4b62d186290abd5651b6ca8a99670b9e820692e11ed5ff8b5e786d6c59475917",
+      "label": "exceptions"
+    },
+    {
+      "id": "late",
+      "description": "Ticket was approved after deployment.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767229210,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "02921de0ba559c7c64e594dc948ea39c48ff4f2642be7072cede26f9b6fe3ffd",
+      "label": "exceptions"
+    },
+    {
+      "id": "expired",
+      "description": "Deployment exactly at expiry.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767229200,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "1dabed06d716e646e62a51ab3836212a80a7b7bfa023ef2be12b59468bb51a16",
+      "label": "exceptions"
+    },
+    {
+      "id": "requester",
+      "description": "Requester approved their own change.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "team-alpha",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "b2ffb86378db200bf038c2fa89689aeb21d7102da83ab27bfa0a1c914dbfb68f",
+      "label": "exceptions"
+    },
+    {
+      "id": "operator",
+      "description": "Operator also approved the deployment.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "releaser",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "97b83da863f4346626c78a79211bd03c9c2462b1deb612c0cd08596523c5afe7",
+      "label": "exceptions"
+    },
+    {
+      "id": "drift",
+      "description": "Artifact digest changed after approval.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "stage",
+            "artifact": "0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "b015d4aa048182d23eba1bc989a6364519b84f27103249edab4b0c59740d1032",
+      "label": "exceptions"
+    },
+    {
+      "id": "environment",
+      "description": "Staging authorization presented for production.",
+      "mandate": {
+        "docket": "Q1-billing",
+        "control_version": "cm-review-1",
+        "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "start": 1767225600,
+        "end": 1767312000,
+        "population": "73164dea664b40c9faa48b1e55704f58f39829064c993cd5c6b241faf7ea2bf0",
+        "expected": 6,
+        "sample_floor": 6
+      },
+      "evidence": {
+        "tickets": [
+          {
+            "id": "CHG-0000",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228600,
+            "expires_at": 1767230100,
+            "environment": "prod",
+            "artifact": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+          },
+          {
+            "id": "CHG-0001",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228630,
+            "expires_at": 1767230130,
+            "environment": "prod",
+            "artifact": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+          },
+          {
+            "id": "CHG-0002",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228660,
+            "expires_at": 1767230160,
+            "environment": "prod",
+            "artifact": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+          },
+          {
+            "id": "CHG-0003",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228690,
+            "expires_at": 1767230190,
+            "environment": "stage",
+            "artifact": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+          },
+          {
+            "id": "CHG-0004",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228720,
+            "expires_at": 1767230220,
+            "environment": "prod",
+            "artifact": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+          },
+          {
+            "id": "CHG-0005",
+            "requester": "team-alpha",
+            "approver": "controls",
+            "approved_at": 1767228750,
+            "expires_at": 1767230250,
+            "environment": "prod",
+            "artifact": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+          }
+        ],
+        "statements": [
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "9be06c2a312a0cbbd5e48a0a792e758ad01538a1fef29832d69c2c7da853f400"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0000",
+              "ticket": "CHG-0000",
+              "operator": "releaser",
+              "deployed_at": 1767229200,
+              "environment": "stage",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "5e218bddabb310a40b617f39c31fa518ac1cd1bcace916e8b1c0847c2b228172"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0001",
+              "ticket": "CHG-0001",
+              "operator": "releaser",
+              "deployed_at": 1767229230,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "f507d8d2b13bc81111e9bd8ff68e51abadfe08351d634f1dc4efd5ae41d518d6"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0002",
+              "ticket": "CHG-0002",
+              "operator": "releaser",
+              "deployed_at": 1767229260,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "b923be2ba3ca12547b4201111ba276efdea4c6831a74b28eba1b266c1c81da62"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0003",
+              "ticket": "CHG-0003",
+              "operator": "releaser",
+              "deployed_at": 1767229290,
+              "environment": "stage",
+              "tier": "routine",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "1cdbf5a36b8f47e0a0f660cb983c54101a6b9ff969dc299ffa1a7caf9556861f"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0004",
+              "ticket": "CHG-0004",
+              "operator": "releaser",
+              "deployed_at": 1767229320,
+              "environment": "prod",
+              "tier": "critical",
+              "complete": true
+            }
+          },
+          {
+            "_type": "https://in-toto.io/Statement/v1",
+            "subject": [
+              {
+                "name": "billing",
+                "digest": {
+                  "sha256": "693e737eb770bb8d70e40d715d7be57c2ddc044bb831bbee81e6b2ecff277792"
+                }
+              }
+            ],
+            "predicateType": "https://github.com/nullviper1/change-docket/predicate/deployment/v1",
+            "predicate": {
+              "id": "DEP-0005",
+              "ticket": "CHG-0005",
+              "operator": "releaser",
+              "deployed_at": 1767229350,
+              "environment": "prod",
+              "tier": "routine",
+              "complete": true
+            }
+          }
+        ]
+      },
+      "seed": "77c14283c58bbf3de1ec75e1c4d5544522fe0438c0869f4ffd6a7ef091da4838",
+      "label": "exceptions"
+    }
+  ]
+}

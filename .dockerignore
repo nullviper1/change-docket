@@ -1,0 +1,13 @@
+**
+!app/
+!app/*.py
+!engine/
+!engine/*.py
+!schemas/
+!schemas/oscal_assessment-results_schema.json
+!schemas/NIST-LICENSE.md
+!requirements.lock
+**/__pycache__/
+**/*.db*
+**/*.pem
+**/*.key

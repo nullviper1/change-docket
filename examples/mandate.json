@@ -1,0 +1,10 @@
+{
+  "docket": "Q1-billing",
+  "control_version": "cm-review-1",
+  "plan_uuid": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "start": 1767225600,
+  "end": 1767312000,
+  "population": "c8a4b214e783a02b67db10af142894aa8910e18df30ce4b85aedf13498a6e40e",
+  "expected": 24,
+  "sample_floor": 6
+}
