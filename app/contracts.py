@@ -63,4 +63,4 @@ def document_requests(app: FastAPI) -> None:
                 post["responses"].setdefault(str(code), {"description": msg})
         return spec
 
-    app.openapi = schema
+    app.openapi = schema  # type: ignore[method-assign]

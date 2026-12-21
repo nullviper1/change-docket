@@ -1,5 +1,7 @@
 # Change Docket
 
+[![CI](https://github.com/nullviper1/change-docket/actions/workflows/ci.yml/badge.svg)](https://github.com/nullviper1/change-docket/actions/workflows/ci.yml)
+
 **Reproduce a deployment audit from the original evidence, down to the last sampled change.**
 
 A control owner commits to a closed deployment window. A preparer reconciles release statements with approved change tickets. A reviewer inspects every exception and a stratified sample of the remaining changes. An auditor can verify all three Ed25519 signatures and regenerate the reports offline.

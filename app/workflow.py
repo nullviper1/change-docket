@@ -4,6 +4,7 @@ import secrets
 
 from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import JSONResponse
+from pydantic import BaseModel
 from starlette.concurrency import run_in_threadpool
 
 from app.routes_admin import ReaderDep
@@ -158,7 +159,12 @@ def retrieve(docket: Id, reader: ReaderDep, state: StateDep):
             detail={"docket": docket},
             now=state.clock(),
         )
-        for field, model in [("package", Package), ("draft", Draft), ("mandate", Order)]:
+        stored: list[tuple[str, type[BaseModel]]] = [
+            ("package", Package),
+            ("draft", Draft),
+            ("mandate", Order),
+        ]
+        for field, model in stored:
             if row[field]:
                 return model.model_validate_json(row[field])
     raise HTTPException(500, "invalid stored state")

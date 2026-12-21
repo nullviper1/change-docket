@@ -2,7 +2,7 @@
 
 from collections import defaultdict
 
-from engine.models import Evidence, Mandate, Result, Row, digest
+from engine.models import Evidence, Mandate, Result, Row, Rule, digest
 
 RULES = {
     "R1": (
@@ -63,18 +63,18 @@ class PolicyEngine:
         )
         rows = []
         clean = defaultdict(list)
-        observed = set()
+        observed: set[Rule] = set()
         for statement in evidence.statements:
             event = statement.predicate
             tier = event.environment + "/" + event.tier
-            hits = []
+            hits: list[Rule] = []
             if (
                 gap
                 or event.complete is not True
                 or not mandate.start <= event.deployed_at < mandate.end
             ):
                 hits.append("R1")
-            ticket = tickets.get(event.ticket)
+            ticket = tickets.get(event.ticket or "")
             if ticket is None:
                 hits.append("R2")
             else:

@@ -18,6 +18,10 @@ jobs:
       - run: python -m pip install --require-hashes -r requirements-dev.lock
       - run: ruff check .
       - run: ruff format --check .
+      - name: Type check
+        run: |
+          python -m pip install mypy==2.5.0
+          python -m mypy
       - run: bandit -q -r app engine scripts
       - run: python -m pytest -q
       - run: python scripts/evaluate.py

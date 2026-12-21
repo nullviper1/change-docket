@@ -1,3 +1,8 @@
+[tool.mypy]
+python_version = "3.12"
+files = ["app", "engine", "scripts"]
+ignore_missing_imports = true
+
 [tool.pytest.ini_options]
 testpaths=["tests"]
 pythonpath=["."]

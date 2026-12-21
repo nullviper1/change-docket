@@ -58,7 +58,7 @@ def render(draft: Draft, review: Review | None = None, actor=""):
     for row in sorted(rows, key=lambda r: (not bool(r.rules), not r.selected, r.deployment)):
         st = records[row.deployment]
         ev = st.predicate
-        t = tickets.get(row.ticket)
+        t = tickets.get(row.ticket or "")
         cls = "flag" if row.rules else ("sample" if row.selected else "other")
         title = ", ".join(row.rules) if row.rules else ("Sampled" if row.selected else "Screened")
         reasons = "".join(f"<p><b>{k} · {RULES[k][1]}</b> — {RULES[k][2]}</p>" for k in row.rules)

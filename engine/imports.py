@@ -27,11 +27,11 @@ def parse_sources(csv_bytes: bytes, jsonl_bytes: bytes) -> Evidence:
         raise ValueError("ticket CSV requires the exact documented header")
     tickets = []
     for fields in table:
-        row = dict(zip(COLUMNS, fields, strict=True))
+        row: dict[str, str | int | None] = dict(zip(COLUMNS, fields, strict=True))
         row["approver"] = row["approver"] or None
         for column in ("approved_at", "expires_at"):
             raw = row[column]
-            if raw and not re.fullmatch("[0-9]{9,10}", raw):
+            if raw and not re.fullmatch("[0-9]{9,10}", str(raw)):
                 raise ValueError("invalid timestamp")
             row[column] = int(raw) if raw else None
         tickets.append(Ticket.model_validate(row))
